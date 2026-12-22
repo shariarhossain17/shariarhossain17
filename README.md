@@ -95,7 +95,7 @@ const shahriar = {
 
 # 🎯 Currently
 
-- 💼 Software Engineer @ **Codinism**
+- 💼 Software Engineer @ **Shareviral**
 - 🚀 Building scalable Full-Stack Web & Mobile Applications
 - 🌱 Learning **System Design**, **Cloud Architecture** & **Distributed Systems**
 - 💻 3+ Years of Professional Experience
@@ -204,22 +204,14 @@ const shahriar = {
 
 ---
 
-# 🚀 Featured Projects
+## Featured projects
+- [CollabNote](https://github.com/shariarhossain17/collabnote_backend): FastAPI backend with Kafka, Redis and Elasticsearch
+- [WritoRCC](https://resume-builder-f6311.web.app): resume builder with Stripe payments and live chat
 
-| Project | Description | Tech Stack |
-|---------|-------------|------------|
-| 🚀 **CollabNote** | Enterprise-grade Notes API with Redis cache, Kafka event processing, Elasticsearch search and Docker deployment. | FastAPI • PostgreSQL • MongoDB • Redis • Kafka • Elasticsearch • Docker |
-| 📄 **WritoRCC** | Resume Builder with Stripe payments, Socket.io collaboration and Role-Based Dashboard. | React • Node.js • MongoDB • Firebase • Stripe • Socket.io |
-
----
-
-# 💻 Competitive Programming
-
-🏅 Solved **200+** algorithmic problems.
-
-- 🟢 LeetCode
-- 🔵 Codeforces (**1200+**)
-- 🟠 CodeChef (**2★**)
+## Problem solving
+- [LeetCode]([https://leetcode.com/u/shariarhossain23/](https://leetcode.com/u/shariarhossain23/)): 250+ solved
+- [Codeforces]([https://codeforces.com/profile/shariar_17](https://codeforces.com/profile/code_hacker_17)_): max rating 1211, rank pupil
+- [CodeChef]([https://www.codechef.com/users/shariarhossain](https://www.codechef.com/users/shariarhossain)): rating 1585, 2-star
 
 ---
 
