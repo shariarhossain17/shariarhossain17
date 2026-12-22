@@ -34,7 +34,7 @@ const shahriar = {
 
   role: "Software Engineer",
 
-  company: "Codinism (Remote)",
+  company: "Shareviral (Remote)",
 
   experience: "3+ Years",
 
